@@ -9,6 +9,8 @@ meta:
 abstract: y
 award: 
 coverage:
+  Financial Times:
+    url: "https://www.ft.com/content/dd5b4b67-8d25-4552-a89a-2d51f837205c"
   VoxEU:
     url: "https://cepr.org/voxeu/columns/decomposing-rise-populist-radical-right-how-changes-priorities-explain-electoral"
   Good Authority:
