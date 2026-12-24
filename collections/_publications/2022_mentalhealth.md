@@ -16,6 +16,9 @@ policy:
   U.S. Supreme Court amicus brief of 22 states and DC:
     url: "https://www.supremecourt.gov/DocketPDF/22/22-555/292783/20231207182233928_Nos.%2022-277%20and%2022-555_Amicus%20Brief.pdf"
     post: (2023)
+  Tennessee Attorney General complaint against Meta:
+    url: "https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2023/pr23-48-complaint.pdf"
+    post: (2023)
   National Academies of Sciences, Engineering, and Medicine:
     url: "https://www.nationalacademies.org/publications/27396"
     post: (2023)
@@ -34,6 +37,9 @@ policy:
   UNDP Human Development Report:
     url: "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf"
     post: (2025)
+  European Parliamentary Research Service:
+    url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775837"
+    post: (2025)
   UK Department for Science, Innovation and Technology:
     url: "https://assets.publishing.service.gov.uk/media/696e0b46bbcea094189e2366/impact-smartphones-social_media-children-study.pdf"
     post: (2026)
@@ -48,6 +54,12 @@ policy:
     post: (2026)
   European Commission impact assessment for the EU KIDS Act:
     url: "https://data.consilium.europa.eu/doc/document/ST-13321-2026-ADD-1/en/pdf"
+    post: (2026)
+  EU Joint Research Centre:
+    url: "https://data.europa.eu/doi/10.2760/9900781"
+    post: (2026)
+  Inter-Parliamentary Union:
+    url: "https://www.ipu.org/resources/publications/issue-briefs/2026-10/protecting-childrens-rights-in-age-ai-parliamentary-action-guide"
     post: (2026)
   UK Independent Review into Mental Health Conditions, ADHD and Autism:
     url: "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
@@ -84,6 +96,8 @@ coverage:
     url: "https://www.nytimes.com/2023/02/24/opinion/social-media-and-teen-depression.html" 
   The New York Times (2):
     url: "https://www.nytimes.com/2023/05/25/opinion/college-students-monks-mental-health-smart-phones.html"
+  The New York Times (3):
+    url: "https://www.nytimes.com/2023/06/17/upshot/social-media-teen-mental-health.html"
   Jerusalem Post:
     url: "https://www.jpost.com/health-and-wellness/mind-and-spirit/article-717454"
   Emily Oster’s Substack:
@@ -92,51 +106,21 @@ coverage:
     url: "https://causalinf.substack.com/p/did-facebook-hurt-our-mental-health"
   Comment is Freed:
     url: "https://samf.substack.com/p/kids-and-social-media-a-mental-health?r=72szy&utm_campaign=post&utm_medium=web"
-  A Dopamine Kick Podcast:
-    url: "https://podcast.adopaminekick.com/1898728/10406894"
   AEA Research highlights:
     url: "https://www.aeaweb.org/research/charts/social-media-mental-health-college"  
   MIT News (Q&A with Alexey Makarin):
     url: "https://news.mit.edu/2023/alexey-makarin-social-media-harms-youth-mental-health-0804"
   Scientific American:
     url: "https://www.scientificamerican.com/article/social-media-can-harm-kids-could-new-regulations-help/"
-  RealClearPolitics:
-    url: "https://www.realclearpolitics.com/articles/2023/07/22/trending_unconstitutional_social_media_restrictions_149519.html"
-  disconnect_d:
-    url: "https://www.disconnectd.com/letters/what-facebook-took-from-us"
   Il Post: 
     url: "https://www.ilpost.it/2023/03/10/smartphone-social-salute-mentale/"
     post: (Italian)
-  Metro: 
-    url: "https://metronews.it/2022/09/19/facebook-ammala-gli-adolescenti/"
-    post: (Italian)
-  La Opinión:
-    url: "https://laopinion.com/2022/09/24/usar-facebook-a-diario-puede-provocar-depresion-y-ansiedad-segun-especialistas-por-que/"
-    post: (Spanish)
-  Terra:    
-    url: "https://www.terra.com.br/byte/estudo-liga-facebook-a-mais-depressao-e-ansiedade-em-jovens-dos-eua,90e4cf366877b92384acb372c2e34cc2k81bddwy.html"
-    post: (Portuguese)
   Fast Company Brasil:
     url: "https://fastcompanybrasil.com/coluna/a-internet-faz-mal-aos-adolescentes-provavelmente-sim-mas-nao-so-ela/"
     post: (Portuguese)
-  piqd:
-    url: "https://www.piqd.de/technologie-gesellschaft/facebooks-start-verursachte-mental-health-probleme-an-us-unis"
-    post: (German)
-  Cash: 
-    url: "https://www.cash.ch/news/top-news/soziale-medien-und-mentale-gesundheit-557003"
-    post: (German)
-  CNN Indonesia:
-    url: "https://www.cnnindonesia.com/teknologi/20221013120515-190-860021/3-cara-cegah-tak-kena-mental-akibat-omongan-netizen"
-    post: (Indonesian)  
   Econs.Online:
     url: "https://econs.online/articles/ekonomika/samye-vazhnye-ekonomicheskie-issledovaniya-i-otkrytiya-2021-goda/"
     post: (Russian)
-  Gazeta.pl:
-    url: "https://zdrowie.gazeta.pl/Zdrowie/7,105645,28933163,korzystanie-z-facebooka-grozi-depresja-naukowcy-istnieje.html"
-    post: (Polish)
-  ExpresseN:
-    url: "https://www.expressen.se/halsoliv/psykologi/angest-och-oro/studie-slar-fast-facebook-ligger-bakom-depressioner/"
-    post: (Swedish)
   N12:
     url: "https://www.mako.co.il/news-science/2022_q3/Article-0d526574c0b3381027.htm"
     post: (Hebrew)
