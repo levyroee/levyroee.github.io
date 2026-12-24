@@ -10,6 +10,8 @@ abstract: y
 coverage: 
   Kellogg Insight:
     url: "https://insight.kellogg.northwestern.edu/article/political-news-not-in-my-feed" 
+  ProMarket:
+    url: "https://www.promarket.org/2026/02/02/how-much-election-news-do-americans-actually-see-on-their-phones/"
   Patrick Ruffini’s Substack:
     url: "https://www.patrickruffini.com/p/the-mother-of-all-redistricting-wars"
 ---
