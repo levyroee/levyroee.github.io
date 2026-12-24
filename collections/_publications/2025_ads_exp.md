@@ -13,8 +13,10 @@ coverage:
     url: "https://www.nature.com/articles/s41562-025-02329-9#Sec4"
   Cato research brief:
     url: "https://www.cato.org/research-briefs-economic-policy/did-political-advertising-facebook-instagram-affect-2020-us"
-  ScienMag:
-    url: "https://scienmag.com/impact-of-2020-election-ads-on-facebook-instagram/"
+  Phys.org:
+    url: "https://phys.org/news/2026-03-political-social-media-ads-outcome.html"
+  Nieman Lab:
+    url: "https://www.niemanlab.org/reading/turns-out-that-political-ads-on-facebook-and-instagram-had-almost-no-effect-on-the-2020-election/"
   Frankfurter Allgemeine Zeitung (in German): 
     url: "https://www.faz.net/aktuell/wissen/computer-mathematik/wahlwerbung-auf-facebook-und-instagram-studie-sieht-kaum-einfluss-110846814.html"  
 ---
