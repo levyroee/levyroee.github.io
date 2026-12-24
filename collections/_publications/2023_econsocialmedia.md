@@ -16,6 +16,9 @@ policy:
   Danish Competition and Consumer Authority:
     url: "https://www.eng.em.dk/publications/2025/young-consumers-and-social-media"
     post: (2025)
+  European Parliamentary Research Service:
+    url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775837"
+    post: (2025)
 coverage:
   VoxEU: 
     url: "https://cepr.org/voxeu/columns/economics-social-media?utm_source=dlvr.it&utm_medium=twitter"

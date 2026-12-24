@@ -58,11 +58,17 @@ policy:
   EU Joint Research Centre:
     url: "https://data.europa.eu/doi/10.2760/9900781"
     post: (2026)
+  EU Joint Research Centre systematic review:
+    url: "https://data.europa.eu/doi/10.2760/3963302"
+    post: (2026)
   Inter-Parliamentary Union:
     url: "https://www.ipu.org/resources/publications/issue-briefs/2026-10/protecting-childrens-rights-in-age-ai-parliamentary-action-guide"
     post: (2026)
   UK Independent Review into Mental Health Conditions, ADHD and Autism:
     url: "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
+    post: (2026)
+  European Commission Employment and Social Outlook:
+    url: "https://data.consilium.europa.eu/doc/document/ST-15369-2026-ADD-2/en/pdf"
     post: (2026)
 coverage:  
   VoxEU Brief: 
