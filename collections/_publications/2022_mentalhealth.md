@@ -19,6 +19,9 @@ policy:
   Tennessee Attorney General complaint against Meta:
     url: "https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2023/pr23-48-complaint.pdf"
     post: (2023)
+  Complaint by 33 state attorneys general against Meta:
+    url: "https://oag.ca.gov/system/files/attachments/press-docs/FINAL%20Meta%20Multistate%20Complaint,%20N.D.%20Cal.%20(REDACTED,%20CONFORMED).pdf"
+    post: (2023)
   National Academies of Sciences, Engineering, and Medicine:
     url: "https://www.nationalacademies.org/publications/27396"
     post: (2023)
@@ -39,6 +42,12 @@ policy:
     post: (2025)
   European Parliamentary Research Service:
     url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775837"
+    post: (2025)
+  California State Assembly committee bill analysis:
+    url: "https://apcp.assembly.ca.gov/system/files/2025-04/ab-56-bauer-kahan-apcp-analysis.pdf"
+    post: (2025)
+  New York Attorney General proposed rules for the SAFE for Kids Act:
+    url: "https://ag.ny.gov/sites/default/files/regulatory-documents/safe-for-kids-act-nprm.pdf"
     post: (2025)
   UK Department for Science, Innovation and Technology:
     url: "https://assets.publishing.service.gov.uk/media/696e0b46bbcea094189e2366/impact-smartphones-social_media-children-study.pdf"

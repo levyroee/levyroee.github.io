@@ -20,5 +20,11 @@ coverage:
   De Correspondent:
     url: "https://decorrespondent.nl/15115/waarom-de-pvv-zo-groot-werd-en-nee-niet-door-geschrapte-buslijnen-guur-neoliberalisme-of-groeiende-ongelijkheid/a46bf847-cc58-042a-37eb-764a39076b8c"
     post: (Dutch)
+  Globes:
+    url: "https://www.globes.co.il/news/article.aspx?did=1001432654"
+    post: (Hebrew interview with Noam Gidron)
+  Telem:
+    url: "https://telem.berl.org.il/10411/"
+    post: (Hebrew, by the authors)
 ---
 Support for populist radical right parties in Europe has increased dramatically in recent years. We decompose the rise of these parties from 2005 to 2020 into four components: changes in party characteristics (positions and leadership demographics), changes in voter attributes (opinions and demographics), changes in voter priorities, and a residual. We merge wide datasets on party characteristics and voter attributes and estimate voter priorities using a probabilistic voting model. The primary driver behind the increased success of the populist radical right lies in voters' changing priorities. In particular, voters increasingly prioritize cultural issues over economic issues. This allows populist radical right parties to tap into a preexisting reservoir of culturally conservative voters, who tend to be older and without a college degree. By contrast, changes in voter attributes and party characteristics do not play a major role in the recent rise of populist radical right parties. We provide reduced-form evidence supporting these results. First, voters increasingly self-identify ideologically based on their cultural opinions rather than their economic opinions, demonstrating that their priorities have changed. Second, voters have not adopted more populist right-wing opinions, explaining why voter opinions do not drive the rise of the populist radical right. Third, while parties' positions have changed, these changes are inconsistent with the main supply-side hypotheses for the increase in populist radical right support.
