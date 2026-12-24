@@ -16,9 +16,6 @@ policy:
   U.S. Supreme Court amicus brief of 22 states and DC:
     url: "https://www.supremecourt.gov/DocketPDF/22/22-555/292783/20231207182233928_Nos.%2022-277%20and%2022-555_Amicus%20Brief.pdf"
     post: (2023)
-  Tennessee Attorney General complaint against Meta:
-    url: "https://www.tn.gov/content/dam/tn/attorneygeneral/documents/pr/2023/pr23-48-complaint.pdf"
-    post: (2023)
   Complaint by 33 state attorneys general against Meta:
     url: "https://oag.ca.gov/system/files/attachments/press-docs/FINAL%20Meta%20Multistate%20Complaint,%20N.D.%20Cal.%20(REDACTED,%20CONFORMED).pdf"
     post: (2023)
