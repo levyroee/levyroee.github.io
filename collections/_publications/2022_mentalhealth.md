@@ -16,11 +16,20 @@ policy:
   U.S. Supreme Court amicus brief of 22 states and DC:
     url: "https://www.supremecourt.gov/DocketPDF/22/22-555/292783/20231207182233928_Nos.%2022-277%20and%2022-555_Amicus%20Brief.pdf"
     post: (2023)
+  National Academies of Sciences, Engineering, and Medicine:
+    url: "https://www.nationalacademies.org/publications/27396"
+    post: (2023)
   Economic Report of the President:
     url: "https://www.govinfo.gov/content/pkg/ERP-2024/pdf/ERP-2024.pdf"
     post: (2024)
   U.S. Treasury:
     url: "https://home.treasury.gov/news/featured-stories/how-does-the-well-being-of-young-adults-compare-to-their-parents"
+    post: (2024)
+  OECD:
+    url: "https://www.oecd.org/en/publications/the-impact-of-digital-technologies-on-well-being_cb173652-en.html"
+    post: (2024)
+  Norwegian government Screen Use Commission (NOU 2024:20):
+    url: "https://www.regjeringen.no/no/dokumenter/nou-2024-20/id3073644/"
     post: (2024)
   UNDP Human Development Report:
     url: "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf"
@@ -31,8 +40,14 @@ policy:
   World Happiness Report:
     url: "https://www.worldhappiness.report/ed/2026/social-media-is-harming-adolescents-at-a-scale-large-enough-to-cause-changes-at-the-population-level/"
     post: (2026)
+  Brookings Hamilton Project:
+    url: "https://www.brookings.edu/articles/digital-addiction-evidence-and-policy-implications/"
+    post: (2026)
   U.S. federal court ruling:
     url: "https://www.courtlistener.com/docket/65407433/2857/in-re-social-media-adolescent-addictionpersonal-injury-products-liability/"
+    post: (2026)
+  European Commission impact assessment for the EU KIDS Act:
+    url: "https://data.consilium.europa.eu/doc/document/ST-13321-2026-ADD-1/en/pdf"
     post: (2026)
   UK Independent Review into Mental Health Conditions, ADHD and Autism:
     url: "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
@@ -51,6 +66,8 @@ coverage:
     url: "https://www.npr.org/sections/health-shots/2023/04/25/1171773181/social-media-teens-mental-health"
   The Atlantic: 
     url: "https://www.theatlantic.com/technology/archive/2023/06/social-media-teen-mental-health-crisis-research-limitations/674371/?utm_source=substack&utm_medium=email"
+  New York Magazine:
+    url: "https://nymag.com/intelligencer/2023/03/4-explanations-for-the-teen-mental-health-crisis.html"
   Financial Times:
     url: "https://www.ft.com/content/a81ad7f0-37be-49f1-a7ac-f0e4c57c4342" 
   The Guardian:
@@ -79,6 +96,8 @@ coverage:
     url: "https://podcast.adopaminekick.com/1898728/10406894"
   AEA Research highlights:
     url: "https://www.aeaweb.org/research/charts/social-media-mental-health-college"  
+  MIT News (Q&A with Alexey Makarin):
+    url: "https://news.mit.edu/2023/alexey-makarin-social-media-harms-youth-mental-health-0804"
   Scientific American:
     url: "https://www.scientificamerican.com/article/social-media-can-harm-kids-could-new-regulations-help/"
   RealClearPolitics:
