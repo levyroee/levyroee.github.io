@@ -34,6 +34,9 @@ policy:
   U.S. federal court ruling:
     url: "https://www.courtlistener.com/docket/65407433/2857/in-re-social-media-adolescent-addictionpersonal-injury-products-liability/"
     post: (2026)
+  UK Independent Review into Mental Health Conditions, ADHD and Autism:
+    url: "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
+    post: (2026)
 coverage:  
   VoxEU Brief: 
     url: "https://cepr.org/voxeu/columns/social-media-and-mental-health"  
