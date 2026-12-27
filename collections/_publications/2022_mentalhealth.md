@@ -24,7 +24,7 @@ policy:
     url: "https://home.treasury.gov/news/featured-stories/how-does-the-well-being-of-young-adults-compare-to-their-parents"
   OECD:
     url: "https://www.oecd.org/en/publications/the-impact-of-digital-technologies-on-well-being_cb173652-en.html"
-  Norwegian government Screen Use Commission (NOU 2024:20):
+  Norwegian government Screen Use Commission:
     url: "https://www.regjeringen.no/no/dokumenter/nou-2024-20/id3073644/"
   UNDP Human Development Report:
     url: "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf"
