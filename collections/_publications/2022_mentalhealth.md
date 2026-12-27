@@ -12,70 +12,42 @@ award: Econometric Society European Meetings (ESEM) Best Paper Award 2022
 policy:
   U.S. Surgeon General's Advisory:
     url: "https://www.hhs.gov/sites/default/files/sg-youth-mental-health-social-media-advisory.pdf"
-    post: (2023)
   U.S. Supreme Court amicus brief of 22 states and DC:
     url: "https://www.supremecourt.gov/DocketPDF/22/22-555/292783/20231207182233928_Nos.%2022-277%20and%2022-555_Amicus%20Brief.pdf"
-    post: (2023)
   Complaint by 33 state attorneys general against Meta:
     url: "https://oag.ca.gov/system/files/attachments/press-docs/FINAL%20Meta%20Multistate%20Complaint,%20N.D.%20Cal.%20(REDACTED,%20CONFORMED).pdf"
-    post: (2023)
   National Academies of Sciences, Engineering, and Medicine:
     url: "https://www.nationalacademies.org/publications/27396"
-    post: (2023)
   Economic Report of the President:
     url: "https://www.govinfo.gov/content/pkg/ERP-2024/pdf/ERP-2024.pdf"
-    post: (2024)
   U.S. Treasury:
     url: "https://home.treasury.gov/news/featured-stories/how-does-the-well-being-of-young-adults-compare-to-their-parents"
-    post: (2024)
   OECD:
     url: "https://www.oecd.org/en/publications/the-impact-of-digital-technologies-on-well-being_cb173652-en.html"
-    post: (2024)
   Norwegian government Screen Use Commission (NOU 2024:20):
     url: "https://www.regjeringen.no/no/dokumenter/nou-2024-20/id3073644/"
-    post: (2024)
   UNDP Human Development Report:
     url: "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf"
-    post: (2025)
   European Parliamentary Research Service:
     url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775837"
-    post: (2025)
   California State Assembly committee bill analysis:
     url: "https://apcp.assembly.ca.gov/system/files/2025-04/ab-56-bauer-kahan-apcp-analysis.pdf"
-    post: (2025)
   New York Attorney General proposed rules for the SAFE for Kids Act:
     url: "https://ag.ny.gov/sites/default/files/regulatory-documents/safe-for-kids-act-nprm.pdf"
-    post: (2025)
   UK Department for Science, Innovation and Technology:
     url: "https://assets.publishing.service.gov.uk/media/696e0b46bbcea094189e2366/impact-smartphones-social_media-children-study.pdf"
-    post: (2026)
-  World Happiness Report:
-    url: "https://www.worldhappiness.report/ed/2026/social-media-is-harming-adolescents-at-a-scale-large-enough-to-cause-changes-at-the-population-level/"
-    post: (2026)
-  Brookings Hamilton Project:
-    url: "https://www.brookings.edu/articles/digital-addiction-evidence-and-policy-implications/"
-    post: (2026)
   U.S. federal court ruling:
     url: "https://www.courtlistener.com/docket/65407433/2857/in-re-social-media-adolescent-addictionpersonal-injury-products-liability/"
-    post: (2026)
   European Commission impact assessment for the EU KIDS Act:
     url: "https://data.consilium.europa.eu/doc/document/ST-13321-2026-ADD-1/en/pdf"
-    post: (2026)
   EU Joint Research Centre:
-    url: "https://data.europa.eu/doi/10.2760/9900781"
-    post: (2026)
-  EU Joint Research Centre systematic review:
     url: "https://data.europa.eu/doi/10.2760/3963302"
-    post: (2026)
   Inter-Parliamentary Union:
     url: "https://www.ipu.org/resources/publications/issue-briefs/2026-10/protecting-childrens-rights-in-age-ai-parliamentary-action-guide"
-    post: (2026)
   UK Independent Review into Mental Health Conditions, ADHD and Autism:
     url: "https://www.gov.uk/government/publications/independent-review-into-mental-health-conditions-adhd-and-autism-final-report"
-    post: (2026)
   European Commission Employment and Social Outlook:
     url: "https://data.consilium.europa.eu/doc/document/ST-15369-2026-ADD-2/en/pdf"
-    post: (2026)
 coverage:  
   VoxEU Brief: 
     url: "https://cepr.org/voxeu/columns/social-media-and-mental-health"  
@@ -104,12 +76,11 @@ coverage:
     url: "https://cosmosmagazine.com/health/teen-girls-depression-black-dog-report/"
   Times of India:
     url: "https://timesofindia.indiatimes.com/times-special/social-media-addiction-gives-you-anxiety-depression-us-study/articleshow/94386354.cms"
-  The New York Times (1):
-    url: "https://www.nytimes.com/2023/02/24/opinion/social-media-and-teen-depression.html" 
-  The New York Times (2):
-    url: "https://www.nytimes.com/2023/05/25/opinion/college-students-monks-mental-health-smart-phones.html"
-  The New York Times (3):
-    url: "https://www.nytimes.com/2023/06/17/upshot/social-media-teen-mental-health.html"
+  The New York Times:
+    links:
+      - "https://www.nytimes.com/2023/02/24/opinion/social-media-and-teen-depression.html"
+      - "https://www.nytimes.com/2023/05/25/opinion/college-students-monks-mental-health-smart-phones.html"
+      - "https://www.nytimes.com/2023/06/17/upshot/social-media-teen-mental-health.html"
   Jerusalem Post:
     url: "https://www.jpost.com/health-and-wellness/mind-and-spirit/article-717454"
   Emily Oster’s Substack:

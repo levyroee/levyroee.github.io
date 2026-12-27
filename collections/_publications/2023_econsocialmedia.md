@@ -12,13 +12,10 @@ ungated: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4708840
 policy:
   UNDP Human Development Report:
     url: "https://hdr.undp.org/system/files/documents/global-report-document/hdr2025reporten.pdf"
-    post: (2025)
   Danish Competition and Consumer Authority:
     url: "https://www.eng.em.dk/publications/2025/young-consumers-and-social-media"
-    post: (2025)
   European Parliamentary Research Service:
     url: "https://www.europarl.europa.eu/thinktank/en/document/EPRS_BRI(2025)775837"
-    post: (2025)
 coverage:
   VoxEU: 
     url: "https://cepr.org/voxeu/columns/economics-social-media?utm_source=dlvr.it&utm_medium=twitter"

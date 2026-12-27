@@ -60,6 +60,35 @@ publications: active
 		  	<br>
 		  {% endif %}
 
+		  {% comment %}
+		    An entry in coverage or policy is either Name: {url, post} or, for several
+		    pieces from one source, Name: {links: [url1, url2, ...], post}, which renders
+		    as "Name (1, 2, ...)" with each number linked.
+		  {% endcomment %}
+		  {% if reference.coverage %}
+   			<span style="font-size: 14px; margin-left: 20px; display:inline-block">
+			Coverage and popular writing:
+			{%- for item in reference.coverage -%}
+				{% assign postText = "" %}
+				{% if item[1].post %}
+				   {% assign postText = " " | append: item[1].post %}
+			    {% endif %}
+				{% if forloop.last == false %}
+					{% assign postText = postText | append: ',' %}
+				{% endif %}
+				{% if item[1].pre %}
+				   {{item[1].pre}}
+			    {% endif %}
+				{% if item[1].links %}
+				{{item[0]}} ({% for l in item[1].links %}<a href={{l}} target="_blank">{{forloop.index}}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}){{postText}}
+				{% else %}
+				<a href={{item[1].url}} target="_blank">{{item[0]}}</a>{{postText}}
+				{% endif %}
+			{% endfor %}
+		   </span>
+		   {% if reference.policy %}<br>{% endif %}
+		  {% endif %}
+
 		  {% if reference.policy %}
    			<span style="font-size: 14px; margin-left: 20px; display:inline-block">
 			Policy cites:
@@ -74,30 +103,14 @@ publications: active
 				{% if item[1].pre %}
 				   {{item[1].pre}}
 			    {% endif %}
+				{% if item[1].links %}
+				{{item[0]}} ({% for l in item[1].links %}<a href={{l}} target="_blank">{{forloop.index}}</a>{% unless forloop.last %}, {% endunless %}{% endfor %}){{postText}}
+				{% else %}
 				<a href={{item[1].url}} target="_blank">{{item[0]}}</a>{{postText}}
+				{% endif %}
 			{% endfor %}
 		   </span>
-		   <br>
 		  {% endif %}
-
-		  {% if reference.coverage %}
-   			<span style="font-size: 14px; margin-left: 20px; display:inline-block">
-			Coverage and popular writing: 
-			{%- for item in reference.coverage -%} 
-				{% assign postText = "" %}
-				{% if item[1].post %}
-				   {% assign postText = " " | append: item[1].post %}
-			    {% endif %}	
-				{% if forloop.last == false %}
-					{% assign postText = postText | append: ',' %}
-				{% endif %}	
-				{% if item[1].pre %}
-				   {{item[1].pre}}
-			    {% endif %}
-				<a href={{item[1].url}} target="_blank">{{item[0]}}</a>{{postText}}				
-			{% endfor %}   
-		   </span>	
-		  {% endif %}	
 		  {% if reference.abstract %}
 		    <details style="margin-top:-6px">
 			<!--- based on https://stackoverflow.com/questions/67495928/missing-disclosure-triangle-when-using-the-summary-tag -->

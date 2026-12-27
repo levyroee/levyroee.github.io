@@ -25,7 +25,7 @@ coverage:
     post: (Hebrew interview with Noam Gidron)
   Telem:
     url: "https://telem.berl.org.il/10411/"
-    post: (Hebrew, by the authors)
+    post: (Hebrew)
   Aftonbladet:
     url: "https://www.aftonbladet.se/kultur/a/Oy3pk1/debatt-om-demokrati-och-hogerpopulism-asa-och-marten-wikforss-svarar-karin-pettersson"
     post: (Swedish)

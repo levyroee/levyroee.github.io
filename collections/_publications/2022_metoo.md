@@ -13,19 +13,12 @@ award:
 policy:
   U.S. Supreme Court amicus brief:
     url: "https://www.supremecourt.gov/DocketPDF/19/19-108/133507/20200219153249647_19-108%20and%2019-184bsacNACDL.pdf"
-    post: (2020)
   Uber US Safety Report:
     url: "https://www.uber.com/us/en/about/reports/us-safety-report/"
-    post: (2022)
-  World Bank Mozambique Gender Assessment:
-    url: "https://openknowledge.worldbank.org/handle/10986/40464"
-    post: (2023)
   European Institute for Gender Equality (Gender Equality Index):
     url: "https://eige.europa.eu/publications-resources/publications/gender-equality-index-2024-tackling-violence-against-women-tackling-gender-inequalities"
-    post: (2025)
   U.S. federal court expert declaration:
     url: "https://www.courtlistener.com/docket/64943083/133/1/new-york-state-rifle-pistol-association-inc-v-james/"
-    post: (2026)
 coverage:  
   Vox:
     url: "https://www.vox.com/2019/12/11/21003592/me-too-movement-sexual-assault-crimes-reporting" 
